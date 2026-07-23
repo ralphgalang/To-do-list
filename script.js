@@ -6,16 +6,16 @@ function AddTask() {
         alert("You must write something!");
     }
     else {
-        let check_box = document.createElement("input");
-        inputBox.type = 'checkbox';
-
         let li = document.createElement("li");
 
-        li.appendChild(check_box);
+        let check_box = document.createElement("input");
+        check_box.type = "checkbox";
+        check_box.className = "task";
 
-        li.innerHTML = inputBox.value;
+        li.appendChild(check_box);
+        li.append(inputBox.value);
+
         listContainer.appendChild(li);
-        
     }
 
     inputBox.value = "";
