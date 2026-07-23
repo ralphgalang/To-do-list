@@ -54,3 +54,8 @@ ul li {
     padding: 12px;
 }
 
+.task {
+    border: none;
+    margin-right: 10px;
+}
+
