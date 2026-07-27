@@ -12,11 +12,21 @@ function AddTask() {
         check_box.type = "checkbox";
         check_box.className = "task";
 
+        let span = document.createElement("span");
+        span.innerHTML = "\u00d7";
+
         li.appendChild(check_box);
         li.append(inputBox.value);
+        li.append(span);
 
         listContainer.appendChild(li);
     }
 
     inputBox.value = "";
 }
+
+listContainer.addEventListener("click", function(e) {
+    if (e.target.tagName === "SPAN ") {
+        e.target.parentElement.remove();
+    }
+})
